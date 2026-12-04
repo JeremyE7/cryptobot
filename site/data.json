@@ -3,7 +3,7 @@
   "strategy_name": "dual_regime_deadband_allocator",
   "strategy_version": "7.0-aggressive",
   "started_at": "2026-09-07 19:00 UTC",
-  "updated_at": "2026-12-02 21:59 UTC",
+  "updated_at": "2026-12-04 00:59 UTC",
   "equity": 9.5163,
   "return_pct": -4.84,
   "cash": 9.5163,
@@ -36,23 +36,23 @@
   "benchmarks": [
     {
       "name": "BTCUSDT",
-      "return_pct": -25.21
+      "return_pct": -33.16
     },
     {
       "name": "BNBUSDT",
-      "return_pct": -24.04
+      "return_pct": -29.62
     },
     {
       "name": "ETHUSDT",
-      "return_pct": -33.4
+      "return_pct": -35.28
     },
     {
       "name": "LINKUSDT",
-      "return_pct": -29.96
+      "return_pct": -32.03
     },
     {
       "name": "EQUAL_WEIGHT",
-      "return_pct": -29.13
+      "return_pct": -32.31
     }
   ],
   "equity_curve": [
@@ -397,11 +397,55 @@
       "equity": 9.51625535
     },
     {
-      "time": "2026-12-02 21:59 UTC",
+      "time": "2026-12-02 23:59 UTC",
+      "equity": 9.51625535
+    },
+    {
+      "time": "2026-12-03 23:59 UTC",
+      "equity": 9.51625535
+    },
+    {
+      "time": "2026-12-04 00:59 UTC",
       "equity": 9.5163
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-04",
+      "datetime": "2026-12-04 00:00 UTC",
+      "regime": "NEUTRAL",
+      "raw_regime": "NEUTRAL",
+      "trigger": "REGIME_CHANGE",
+      "trigger_label": "Cambio de régimen",
+      "reason": "BEAR_TO_NEUTRAL",
+      "reason_text": "El mercado dejó de ser bajista: espera confirmación antes de comprar.",
+      "action": "ESPERÓ",
+      "action_kind": "cash",
+      "selected": [],
+      "target_exposure_pct": 0.0,
+      "equity": 9.516255,
+      "turnover": 0.0,
+      "summary": "El mercado dejó de ser bajista: espera confirmación antes de comprar. Sin exposición: 100% en efectivo.",
+      "trades": []
+    },
+    {
+      "date": "2026-12-03",
+      "datetime": "2026-12-03 00:00 UTC",
+      "regime": "BEAR",
+      "raw_regime": "BEAR",
+      "trigger": "REGIME_CHANGE",
+      "trigger_label": "Cambio de régimen",
+      "reason": "BEAR_IMMEDIATE",
+      "reason_text": "Señal bajista: salida inmediata a efectivo.",
+      "action": "ESPERÓ",
+      "action_kind": "cash",
+      "selected": [],
+      "target_exposure_pct": 0.0,
+      "equity": 9.516255,
+      "turnover": 0.0,
+      "summary": "Señal bajista: salida inmediata a efectivo. Sin exposición: 100% en efectivo.",
+      "trades": []
+    },
     {
       "date": "2026-12-02",
       "datetime": "2026-12-02 00:00 UTC",
@@ -607,42 +651,6 @@
       "raw_regime": "BEAR",
       "trigger": "NONE",
       "trigger_label": "Revisión diaria",
-      "reason": "BEAR_IMMEDIATE",
-      "reason_text": "Señal bajista: salida inmediata a efectivo.",
-      "action": "ESPERÓ",
-      "action_kind": "cash",
-      "selected": [],
-      "target_exposure_pct": 0.0,
-      "equity": 9.516255,
-      "turnover": 0.0,
-      "summary": "Señal bajista: salida inmediata a efectivo. Sin exposición: 100% en efectivo.",
-      "trades": []
-    },
-    {
-      "date": "2026-11-20",
-      "datetime": "2026-11-20 00:00 UTC",
-      "regime": "BEAR",
-      "raw_regime": "BEAR",
-      "trigger": "NONE",
-      "trigger_label": "Revisión diaria",
-      "reason": "BEAR_IMMEDIATE",
-      "reason_text": "Señal bajista: salida inmediata a efectivo.",
-      "action": "ESPERÓ",
-      "action_kind": "cash",
-      "selected": [],
-      "target_exposure_pct": 0.0,
-      "equity": 9.516255,
-      "turnover": 0.0,
-      "summary": "Señal bajista: salida inmediata a efectivo. Sin exposición: 100% en efectivo.",
-      "trades": []
-    },
-    {
-      "date": "2026-11-19",
-      "datetime": "2026-11-19 00:00 UTC",
-      "regime": "BEAR",
-      "raw_regime": "BEAR",
-      "trigger": "REGIME_CHANGE",
-      "trigger_label": "Cambio de régimen",
       "reason": "BEAR_IMMEDIATE",
       "reason_text": "Señal bajista: salida inmediata a efectivo.",
       "action": "ESPERÓ",
