@@ -3,8 +3,8 @@
 Strategy       : dual_regime_deadband_allocator 7.0-aggressive (FROZEN)
 Started        : 2026-09-07 19:00 UTC
 First eligible : 2026-09-08 00:00 UTC
-Last processed : 2026-12-24 00:00 UTC
-Market mark    : 2026-12-24 06:44 UTC
+Last processed : 2026-12-25 00:00 UTC
+Market mark    : 2026-12-25 05:44 UTC
 Initial        : $10.0000
 Equity         : $9.5163
 Return         : -4.84%
@@ -12,7 +12,7 @@ Max DD         : -5.16%
 Cash           : $9.5163
 Invested       : $0.0000 (0.00%)
 Regime         : NEUTRAL (raw=NEUTRAL)
-Trades         : 2 legs across 108 processed day(s)
+Trades         : 2 legs across 109 processed day(s)
 Costs          : $0.0143 (fees $0.0095 + slip $0.0048)
 Turnover       : $9.5306
 
@@ -20,11 +20,11 @@ Positions:
   CASH
 
 Forward benchmarks from the exact paper start:
-  BTCUSDT        -39.58%
-  BNBUSDT        -38.16%
-  ETHUSDT        -37.90%
-  LINKUSDT       -39.11%
-  EQUAL_WEIGHT   -38.39%
+  BTCUSDT        -37.13%
+  BNBUSDT        -36.81%
+  ETHUSDT        -36.75%
+  LINKUSDT       -37.60%
+  EQUAL_WEIGHT   -37.05%
 
 Integrity:
   PASS SQLite + ledger/account totals consistent
