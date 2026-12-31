@@ -3,7 +3,7 @@
   "strategy_name": "dual_regime_deadband_allocator",
   "strategy_version": "7.0-aggressive",
   "started_at": "2026-09-07 19:00 UTC",
-  "updated_at": "2026-12-31 05:59 UTC",
+  "updated_at": "2026-12-31 07:14 UTC",
   "equity": 9.5163,
   "return_pct": -4.84,
   "cash": 9.5163,
@@ -36,23 +36,23 @@
   "benchmarks": [
     {
       "name": "BTCUSDT",
-      "return_pct": -35.01
+      "return_pct": -35.66
     },
     {
       "name": "BNBUSDT",
-      "return_pct": -35.34
+      "return_pct": -35.85
     },
     {
       "name": "ETHUSDT",
-      "return_pct": -33.56
+      "return_pct": -34.14
     },
     {
       "name": "LINKUSDT",
-      "return_pct": -38.5
+      "return_pct": -39.24
     },
     {
       "name": "EQUAL_WEIGHT",
-      "return_pct": -35.8
+      "return_pct": -36.41
     }
   ],
   "equity_curve": [
@@ -513,7 +513,7 @@
       "equity": 9.51625535
     },
     {
-      "time": "2026-12-31 05:59 UTC",
+      "time": "2026-12-31 07:14 UTC",
       "equity": 9.5163
     }
   ],
